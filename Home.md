@@ -175,4 +175,4 @@ Should any errors pop up after running the command above, try instead:
 python3 vad_doa.py
 ```
 
-Python 3 might not recognise the *Queue* module, and in the case this happens, edit *mic_array.py* to show *import queue* (line 2). Then, go to line 25 of the same script and modify it to show *self.queue = queue.Queue()*. Then, run again the command above.
+Python 3 might not recognise the *Queue* module, and in the case this happens, edit *mic_array.py* to show *import queue* (line 2). Then, go to line 25 of the same script and modify it to show *self.queue = queue.Queue()*. Run again the command above.
